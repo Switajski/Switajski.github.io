@@ -1,4 +1,6 @@
-# How does AI code make me happy?
+# Closing the feedback loop: why coding agents beat chat bots
+
+*28.7.2025*
 
 ## Ideal workflow of a AI chat bot
 ![alt text](image-4.png)

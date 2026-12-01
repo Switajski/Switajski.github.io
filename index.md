@@ -7,9 +7,11 @@ from 20.7.2018
 * [GraphQL tech talk on youtube together with Tobias Tschech in German](https://www.youtube.com/watch?v=9gilc39zUOE)
 from 4.8.2020
 
-* [How does AI code make me happy?](http://switajski.github.io/ai-workflow)
+* [Closing the feedback loop: why coding agents beat chat bots](http://switajski.github.io/ai-workflow)
+from 28.7.2025
 
 ## Other than IT
 
 [Mini ramp Project for my home-town](http://switajski.github.io/miniramp)
+from 19.2.2024, updated 7.7.2025
 

@@ -1,5 +1,7 @@
 # Miniramp fuer die Oeffentlichkeit
 
+*19.2.2024, aktualisiert 7.7.2025*
+
 Ich will eine [Skateboard Miniramp 750 x 375 x 100 cm](https://www.backyard-ramps.com/skateboard-miniramp-750x375x100) kaufen, auf einem oeffentlichen Platz bauen und sie der Oeffentlichkeit zur 
  Verfuegung stellen. 
 
@@ -26,3 +28,6 @@ Da ist aber die Stadt wie gesagt der kundige Ansprechpartner, da sie die ja auch
 - Laufende Verkehrssicherungspflichten waehrend des Betriebs
 - Ort: Vorzugsweise in der Naehe vom alten Amtsgericht :)
 
+## Danke
+
+Vielen Dank an Bürgermeister Hartmut Stern für die Unterstützung meines Projekts!
