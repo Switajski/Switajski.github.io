@@ -13,5 +13,5 @@ from 28.7.2025
 ## Other than IT
 
 [Mini ramp Project for my home-town](http://switajski.github.io/miniramp)
-from 19.2.2024, updated 7.7.2025
+from 19.2.2024, updated 1.12.2026 – now open to everyone at the pumptrack in Hollfeld
 
