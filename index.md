@@ -10,6 +10,14 @@ from 4.8.2020
 * [Closing the feedback loop: why coding agents beat chat bots](http://switajski.github.io/ai-workflow)
 from 28.7.2025
 
+## Running & econometrics
+
+* [Laufökonomie: econometrics for runners (in German)](https://github.com/Switajski/laufoekonomie) – how efficiently does a runner turn heartbeats into distance? Hypotheses, regression models and their uncertainty, in Jupyter notebooks
+from 10.11.2026
+
+* [banister-trainingslast: fitness, fatigue and form after Banister (in German)](https://github.com/Switajski/banister-trainingslast) – a Claude Code skill that computes training load, CTL, ATL and form like intervals.icu and checks the result against it
+from 30.11.2026
+
 ## Other than IT
 
 [Mini ramp Project for my home-town](http://switajski.github.io/miniramp)
